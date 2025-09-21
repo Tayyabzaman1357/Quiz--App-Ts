@@ -1,0 +1,102 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-image: url("https://i.pinimg.com/originals/3d/c3/87/3dc387151b115cf7ae0cf344b8e40eff.gif");
+  background-repeat: no-repeat; 
+  background-size: cover;           
+  background-position: center;      
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+}
+.Quiz {
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 350px;
+    text-align: center;
+
+  }
+h1 {
+    margin-bottom: 20px;
+    color: #ffffff;
+    }
+#questions {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #ffffff;
+  }
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+     }
+.option {
+    font-weight: bold;
+    background-color: #c8cfdb;
+    padding: 12px 20px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  }
+.option:hover{
+background-color: #1e3a8a; 
+color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+.selected {
+    border-color: #000000; 
+    background-color: #0c0e88; 
+    color: #0f172a; 
+  }
+   .option.selected:hover {
+   background-color: #0c0e88;
+  }
+#next-btn {
+    padding: 10px 20px;
+    background-color: #0e2687; 
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+     font-weight: bold;
+    transition: background-color 0.2s ease;
+  }
+#next-btn:hover {
+    background-color: #1b0ec7; 
+  }
+#score {
+    font-weight: bold;
+    color: #ffffff; 
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 20px;
+  }
+
+#finish-btn,
+#restart-btn {
+  padding: 10px 20px;
+  background-color: #0e2687;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 10px;
+  transition: background-color 0.2s ease;
+}
+
+#finish-btn:hover,
+#restart-btn:hover {
+  background-color: #1b0ec7;
+}
